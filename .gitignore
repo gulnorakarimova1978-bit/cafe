@@ -1,0 +1,10 @@
+# Local & raw design archives (excluded from production repo)
+.netlify/
+stitch_toshkent_kafe_veb_sayti.zip
+stitch_toshkent_kafe_veb_sayti/
+brainstorms/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
